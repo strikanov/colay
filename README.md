@@ -19,4 +19,4 @@ Colay brings AI models from different providers into one workspace. Choose the m
 - **Organize your work.** Save text, links, screenshots, and files to Pinboards, then bring a card into a conversation.
 - **Reuse what you copy.** Find previous clips and images in Clipboard History on desktop.
 
-For account or product questions, contact [Colay support](mailto:support@evahelp.ai).
+For account or product questions, contact [Support@Colay.app](mailto:Support@Colay.app).
